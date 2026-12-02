@@ -57,3 +57,7 @@ Within each library, the following functions are available:
 ## License
 
 [MIT](https://github.com/influenceth/cubit/LICENSE) © [Unstoppable Games, Inc.](https://unstoppablegames.io)
+
+### Cairo toolchain
+
+Cubit 1.5.0 requires Cairo >=2.22.0 and <3.0.0. CI uses Scarb/Cairo 2.22.0 as the tested baseline; downstream projects select their own compatible compiler. The arithmetic API and fixed-point representations are unchanged. This release replaces removed integer conversion helpers with checked `NonZero` conversions and updates comparison syntax for the new parser. The JavaScript package is unchanged.
